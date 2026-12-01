@@ -13,7 +13,7 @@
     "week52_high": 21.14,
     "week52_low": 17.4,
     "beta": 0.643,
-    "fetched_utc": "2026-12-01T03:32+00:00"
+    "fetched_utc": "2026-12-01T12:01+00:00"
   },
   "BBDC": {
     "ticker": "BBDC",
@@ -24,17 +24,17 @@
     "mtd_pct": -1.62,
     "ytd_pct": -7.3,
     "ltm_pct": -5.65,
-    "div_yield_pct": 12.11,
+    "div_yield_pct": 12.22,
     "market_cap": 891055552,
     "week52_high": 9.54,
     "week52_low": 7.96,
     "beta": 0.715,
-    "fetched_utc": "2026-12-01T03:32+00:00"
+    "fetched_utc": "2026-12-01T12:01+00:00"
   },
   "BCRED": {
     "ticker": "BCRED",
     "error": "empty history",
-    "fetched_utc": "2026-12-01T03:32+00:00"
+    "fetched_utc": "2026-12-01T12:01+00:00"
   },
   "BCSF": {
     "ticker": "BCSF",
@@ -45,12 +45,12 @@
     "mtd_pct": -1.76,
     "ytd_pct": -23.94,
     "ltm_pct": -25.6,
-    "div_yield_pct": 15.67,
+    "div_yield_pct": 15.88,
     "market_cap": 686308800,
     "week52_high": 14.7,
     "week52_low": 10.0,
     "beta": 0.642,
-    "fetched_utc": "2026-12-01T03:32+00:00"
+    "fetched_utc": "2026-12-01T12:01+00:00"
   },
   "BXSL": {
     "ticker": "BXSL",
@@ -61,12 +61,12 @@
     "mtd_pct": -1.33,
     "ytd_pct": -12.72,
     "ltm_pct": -16.77,
-    "div_yield_pct": 13.22,
+    "div_yield_pct": 13.4,
     "market_cap": 5360879616,
     "week52_high": 28.59,
     "week52_low": 22.47,
     "beta": 0.454,
-    "fetched_utc": "2026-12-01T03:32+00:00"
+    "fetched_utc": "2026-12-01T12:01+00:00"
   },
   "CGBD": {
     "ticker": "CGBD",
@@ -77,12 +77,12 @@
     "mtd_pct": -0.19,
     "ytd_pct": -13.85,
     "ltm_pct": -14.26,
-    "div_yield_pct": 12.84,
+    "div_yield_pct": 13.01,
     "market_cap": 731794944,
     "week52_high": 13.28,
     "week52_low": 9.945,
     "beta": 0.713,
-    "fetched_utc": "2026-12-01T03:32+00:00"
+    "fetched_utc": "2026-12-01T12:01+00:00"
   },
   "FSK": {
     "ticker": "FSK",
@@ -93,12 +93,12 @@
     "mtd_pct": 4.9,
     "ytd_pct": -21.88,
     "ltm_pct": -26.54,
-    "div_yield_pct": 15.17,
+    "div_yield_pct": 15.21,
     "market_cap": 3164774144,
-    "week52_high": 16.165,
+    "week52_high": 15.895,
     "week52_low": 9.72,
     "beta": 0.942,
-    "fetched_utc": "2026-12-01T03:32+00:00"
+    "fetched_utc": "2026-12-01T12:01+00:00"
   },
   "GBDC": {
     "ticker": "GBDC",
@@ -109,12 +109,12 @@
     "mtd_pct": -1.89,
     "ytd_pct": -8.03,
     "ltm_pct": -10.86,
-    "div_yield_pct": 10.4,
+    "div_yield_pct": 10.58,
     "market_cap": 3224986368,
     "week52_high": 14.41,
     "week52_low": 11.77,
     "beta": 0.444,
-    "fetched_utc": "2026-12-01T03:32+00:00"
+    "fetched_utc": "2026-12-01T12:01+00:00"
   },
   "GSBD": {
     "ticker": "GSBD",
@@ -125,12 +125,12 @@
     "mtd_pct": -13.21,
     "ytd_pct": -16.49,
     "ltm_pct": -21.95,
-    "div_yield_pct": 16.33,
+    "div_yield_pct": 16.52,
     "market_cap": 860630720,
     "week52_high": 10.375,
     "week52_low": 7.665,
     "beta": null,
-    "fetched_utc": "2026-12-01T03:32+00:00"
+    "fetched_utc": "2026-12-01T12:01+00:00"
   },
   "HTGC": {
     "ticker": "HTGC",
@@ -141,12 +141,12 @@
     "mtd_pct": -4.64,
     "ytd_pct": -15.94,
     "ltm_pct": -12.5,
-    "div_yield_pct": 11.68,
+    "div_yield_pct": 11.88,
     "market_cap": 2998661888,
     "week52_high": 19.13,
     "week52_low": 13.7,
     "beta": 0.746,
-    "fetched_utc": "2026-12-01T03:32+00:00"
+    "fetched_utc": "2026-12-01T12:01+00:00"
   },
   "MAIN": {
     "ticker": "MAIN",
@@ -157,12 +157,12 @@
     "mtd_pct": 4.52,
     "ytd_pct": -4.36,
     "ltm_pct": -0.28,
-    "div_yield_pct": 7.64,
+    "div_yield_pct": 7.69,
     "market_cap": 5420579328,
     "week52_high": 65.23,
     "week52_low": 48.95,
     "beta": 0.743,
-    "fetched_utc": "2026-12-01T03:32+00:00"
+    "fetched_utc": "2026-12-01T12:01+00:00"
   },
   "MFIC": {
     "ticker": "MFIC",
@@ -178,7 +178,7 @@
     "week52_high": 12.34,
     "week52_low": 8.11,
     "beta": 0.644,
-    "fetched_utc": "2026-12-01T03:32+00:00"
+    "fetched_utc": "2026-12-01T12:01+00:00"
   },
   "MSDL": {
     "ticker": "MSDL",
@@ -189,12 +189,12 @@
     "mtd_pct": -4.61,
     "ytd_pct": -19.72,
     "ltm_pct": -22.86,
-    "div_yield_pct": 13.5,
+    "div_yield_pct": 13.68,
     "market_cap": 1102078592,
     "week52_high": 17.91,
     "week52_low": 12.71,
     "beta": 0.655,
-    "fetched_utc": "2026-12-01T03:32+00:00"
+    "fetched_utc": "2026-12-01T12:01+00:00"
   },
   "NMFC": {
     "ticker": "NMFC",
@@ -205,12 +205,12 @@
     "mtd_pct": -2.99,
     "ytd_pct": -25.95,
     "ltm_pct": -29.11,
-    "div_yield_pct": 14.49,
+    "div_yield_pct": 14.66,
     "market_cap": 644165312,
     "week52_high": 9.84,
     "week52_low": 6.3,
     "beta": 0.63,
-    "fetched_utc": "2026-12-01T03:32+00:00"
+    "fetched_utc": "2026-12-01T12:01+00:00"
   },
   "OBDC": {
     "ticker": "OBDC",
@@ -221,12 +221,12 @@
     "mtd_pct": 5.0,
     "ytd_pct": -12.23,
     "ltm_pct": -17.6,
-    "div_yield_pct": 12.01,
+    "div_yield_pct": 12.19,
     "market_cap": 5346223104,
     "week52_high": 13.575,
     "week52_low": 9.813,
     "beta": 0.697,
-    "fetched_utc": "2026-12-01T03:32+00:00"
+    "fetched_utc": "2026-12-01T12:01+00:00"
   },
   "OCSL": {
     "ticker": "OCSL",
@@ -237,12 +237,12 @@
     "mtd_pct": 0.99,
     "ytd_pct": -3.77,
     "ltm_pct": -10.84,
-    "div_yield_pct": 10.38,
+    "div_yield_pct": 10.44,
     "market_cap": 1079928448,
     "week52_high": 13.91,
     "week52_low": 10.63,
     "beta": 0.572,
-    "fetched_utc": "2026-12-01T03:32+00:00"
+    "fetched_utc": "2026-12-01T12:01+00:00"
   },
   "PSEC": {
     "ticker": "PSEC",
@@ -253,12 +253,12 @@
     "mtd_pct": -19.25,
     "ytd_pct": -49.81,
     "ltm_pct": -50.0,
-    "div_yield_pct": 30.0,
+    "div_yield_pct": 32.31,
     "market_cap": 724086016,
     "week52_high": 3.13,
     "week52_low": 1.22,
     "beta": 0.835,
-    "fetched_utc": "2026-12-01T03:32+00:00"
+    "fetched_utc": "2026-12-01T12:01+00:00"
   },
   "SLRC": {
     "ticker": "SLRC",
@@ -269,12 +269,12 @@
     "mtd_pct": -5.16,
     "ytd_pct": -28.65,
     "ltm_pct": -30.1,
-    "div_yield_pct": 11.05,
+    "div_yield_pct": 11.24,
     "market_cap": 591987072,
     "week52_high": 16.36,
     "week52_low": 10.77,
     "beta": 0.697,
-    "fetched_utc": "2026-12-01T03:32+00:00"
+    "fetched_utc": "2026-12-01T12:01+00:00"
   },
   "TCPC": {
     "ticker": "TCPC",
@@ -285,12 +285,12 @@
     "mtd_pct": -0.24,
     "ytd_pct": -23.77,
     "ltm_pct": -30.96,
-    "div_yield_pct": 15.93,
+    "div_yield_pct": 16.31,
     "market_cap": 349874592,
     "week52_high": 6.25,
     "week52_low": 3.08,
     "beta": 1.031,
-    "fetched_utc": "2026-12-01T03:32+00:00"
+    "fetched_utc": "2026-12-01T12:01+00:00"
   },
   "TRIN": {
     "ticker": "TRIN",
@@ -301,12 +301,12 @@
     "mtd_pct": 2.59,
     "ytd_pct": 18.91,
     "ltm_pct": 19.48,
-    "div_yield_pct": 11.68,
+    "div_yield_pct": 11.71,
     "market_cap": 1721377152,
     "week52_high": 18.895,
     "week52_low": 14.13,
     "beta": 0.725,
-    "fetched_utc": "2026-12-01T03:32+00:00"
+    "fetched_utc": "2026-12-01T12:01+00:00"
   },
   "TSLX": {
     "ticker": "TSLX",
@@ -317,12 +317,12 @@
     "mtd_pct": -1.13,
     "ytd_pct": -19.75,
     "ltm_pct": -19.75,
-    "div_yield_pct": 7.44,
+    "div_yield_pct": 7.52,
     "market_cap": 1668280448,
     "week52_high": 22.84,
     "week52_low": 16.04,
     "beta": 0.641,
-    "fetched_utc": "2026-12-01T03:32+00:00"
+    "fetched_utc": "2026-12-01T12:01+00:00"
   },
   "WHF": {
     "ticker": "WHF",
@@ -333,11 +333,11 @@
     "mtd_pct": 0.38,
     "ytd_pct": 15.11,
     "ltm_pct": 10.96,
-    "div_yield_pct": 12.14,
+    "div_yield_pct": 12.5,
     "market_cap": 171811776,
     "week52_high": 8.54,
     "week52_low": 6.07,
     "beta": 0.412,
-    "fetched_utc": "2026-12-01T03:32+00:00"
+    "fetched_utc": "2026-12-01T12:01+00:00"
   }
 }
