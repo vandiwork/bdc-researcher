@@ -1,7 +1,5 @@
 {
-  "last_full_refresh_utc": "2026-12-08T08:27:35.073715+00:00",
+  "last_full_refresh_utc": "2026-12-09T07:50:10.379774+00:00",
   "trigger": "schedule",
-  "run_url": "https://github.com/vandiwork/bdc-researcher/actions/runs/48019494621",
-  "last_market_refresh_utc": "2026-12-08T23:54:49.533918+00:00",
-  "last_market_run_url": "https://github.com/vandiwork/bdc-researcher/actions/runs/48191079118"
+  "run_url": "https://github.com/vandiwork/bdc-researcher/actions/runs/48255057697"
 }
