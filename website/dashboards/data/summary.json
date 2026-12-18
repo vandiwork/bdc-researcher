@@ -1,35 +1,35 @@
 {
   "as_of": "2026-09-30",
-  "total_fv_k": 200296750,
-  "total_positions": 8714,
+  "total_fv_k": 200124101,
+  "total_positions": 8687,
   "bdcs": {
     "ARCC": {
       "ticker": "ARCC",
-      "positions": 1023,
-      "total_fv_k": 29439600,
+      "positions": 1025,
+      "total_fv_k": 29310000,
       "sectors": {
-        "Information Technology": 4862500,
-        "Industrials": 3556900,
-        "Consumer Staples": 646300,
-        "Health Care": 4003400,
-        "Consumer Discretionary": 4330600,
-        "Financials": 8107500,
-        "Black Box": 1201600,
-        "Other": 47400,
-        "Energy": 330400,
-        "Utilities": 613300,
-        "Communication Services": 1037200,
-        "Materials": 700100,
-        "Real Estate": 2400
+        "Information Technology": 4613700,
+        "Industrials": 4095400,
+        "Consumer Staples": 615500,
+        "Health Care": 3858000,
+        "Consumer Discretionary": 3036900,
+        "Financials": 8985400,
+        "Communication Services": 1026600,
+        "Materials": 785400,
+        "Black Box": 1234300,
+        "Other": 45600,
+        "Energy": 293300,
+        "Utilities": 695900,
+        "Real Estate": 24000
       },
       "types": {
-        "First Lien": 17361100,
-        "Common Equity": 4554800,
-        "Preferred Equity": 2233900,
-        "Subordinated": 3949200,
-        "Second Lien": 1293500,
-        "Warrant": 26500,
-        "Other": 20600
+        "First Lien": 16921200,
+        "Common Equity": 4758600,
+        "Preferred Equity": 2332700,
+        "Subordinated": 4068000,
+        "Second Lien": 1172500,
+        "Other": 26900,
+        "Warrant": 30100
       }
     },
     "BBDC": {
@@ -37,9 +37,9 @@
       "positions": 671,
       "total_fv_k": 2955816,
       "sectors": {
-        "Industrials": 965937,
-        "Financials": 917683,
-        "Consumer Discretionary": 185510,
+        "Industrials": 970655,
+        "Consumer Discretionary": 183157,
+        "Financials": 915318,
         "Consumer Staples": 80557,
         "Materials": 81851,
         "Energy": 11974,
@@ -68,9 +68,9 @@
       "total_fv_k": 75678813,
       "sectors": {
         "Industrials": 24672511,
-        "Consumer Discretionary": 2674968,
+        "Consumer Discretionary": 2665976,
         "Health Care": 12813415,
-        "Financials": 6215558,
+        "Financials": 6224550,
         "Materials": 462199,
         "Consumer Staples": 87227,
         "Real Estate": 998259,
@@ -154,9 +154,9 @@
       "positions": 245,
       "total_fv_k": 2339412,
       "sectors": {
-        "Financials": 264930,
+        "Financials": 258934,
         "Health Care": 357138,
-        "Industrials": 438862,
+        "Industrials": 444858,
         "Consumer Discretionary": 360927,
         "Materials": 91195,
         "Consumer Staples": 16766,
@@ -181,10 +181,10 @@
       "total_fv_k": 12297100,
       "sectors": {
         "Information Technology": 2357900,
-        "Industrials": 3243900,
+        "Industrials": 3264100,
         "Health Care": 1831500,
-        "Financials": 1352300,
-        "Consumer Discretionary": 747700,
+        "Financials": 1311000,
+        "Consumer Discretionary": 768800,
         "Communication Services": 539900,
         "Materials": 308400,
         "Real Estate": 205100,
@@ -206,15 +206,15 @@
       "positions": 932,
       "total_fv_k": 8239815,
       "sectors": {
-        "Industrials": 815622,
-        "Information Technology": 2608832,
+        "Industrials": 807754,
+        "Information Technology": 2562482,
         "Utilities": 54035,
-        "Consumer Discretionary": 1624011,
-        "Financials": 644627,
+        "Consumer Discretionary": 1627025,
+        "Financials": 694039,
         "Consumer Staples": 369293,
         "Materials": 274179,
         "Energy": 2744,
-        "Health Care": 1780568,
+        "Health Care": 1782360,
         "Communication Services": 10758,
         "Real Estate": 55146,
         "Other": 0
@@ -238,8 +238,8 @@
         "Health Care": 616618,
         "Energy": 42412,
         "Industrials": 524707,
-        "Information Technology": 1107533,
-        "Consumer Discretionary": 337742,
+        "Information Technology": 1084794,
+        "Consumer Discretionary": 360481,
         "Consumer Staples": 61112,
         "Communication Services": 170646,
         "Utilities": 58027
@@ -283,8 +283,8 @@
       "total_fv_k": 5800369,
       "sectors": {
         "Consumer Staples": 206503,
-        "Industrials": 2575348,
-        "Financials": 402837,
+        "Industrials": 2565330,
+        "Financials": 401647,
         "Cash & Equivalents": 501387,
         "Information Technology": 575501,
         "Energy": 190341,
@@ -294,6 +294,7 @@
         "Consumer Discretionary": 327098,
         "Materials": 174924,
         "Utilities": 172870,
+        "Black Box": 11208,
         "Real Estate": 21323
       },
       "types": {
@@ -338,10 +339,10 @@
       "positions": 570,
       "total_fv_k": 3895726,
       "sectors": {
-        "Industrials": 804636,
+        "Industrials": 804992,
         "Consumer Discretionary": 425837,
-        "Information Technology": 1455314,
-        "Financials": 623352,
+        "Information Technology": 1419233,
+        "Financials": 659077,
         "Materials": 63516,
         "Communication Services": 72873,
         "Consumer Staples": 28110,
@@ -361,27 +362,27 @@
     },
     "NMFC": {
       "ticker": "NMFC",
-      "positions": 271,
-      "total_fv_k": 2724699,
+      "positions": 242,
+      "total_fv_k": 2681650,
       "sectors": {
-        "Information Technology": 735622,
-        "Real Estate": 47334,
-        "Consumer Discretionary": 219981,
-        "Health Care": 390379,
-        "Industrials": 415422,
-        "Materials": 31700,
-        "Energy": 23354,
-        "Financials": 63364,
-        "Other": 155241,
-        "Black Box": 642302
+        "Information Technology": 628587,
+        "Real Estate": 47978,
+        "Consumer Discretionary": 273363,
+        "Health Care": 306544,
+        "Industrials": 338997,
+        "Materials": 32063,
+        "Financials": 63663,
+        "Other": 191049,
+        "Black Box": 723228,
+        "Energy": 76178
       },
       "types": {
-        "First Lien": 1507806,
-        "Subordinated": 101184,
-        "Second Lien": 74299,
-        "Common Equity": 528298,
-        "Other": 356886,
-        "Preferred Equity": 155861,
+        "First Lien": 1432802,
+        "Subordinated": 104477,
+        "Second Lien": 90712,
+        "Common Equity": 752690,
+        "Other": 140325,
+        "Preferred Equity": 160279,
         "Warrant": 365
       }
     },
@@ -391,11 +392,11 @@
       "total_fv_k": 18203802,
       "sectors": {
         "Communication Services": 1040284,
-        "Financials": 4656383,
-        "Industrials": 2608435,
-        "Consumer Discretionary": 1134729,
+        "Industrials": 2822872,
+        "Financials": 4701117,
+        "Consumer Discretionary": 939809,
         "Real Estate": 688679,
-        "Information Technology": 2143393,
+        "Information Technology": 2079142,
         "Materials": 1007014,
         "Consumer Staples": 978256,
         "Health Care": 3128038,
@@ -417,17 +418,17 @@
       "positions": 266,
       "total_fv_k": 2742553,
       "sectors": {
-        "Information Technology": 527659,
+        "Information Technology": 510910,
         "Energy": 34847,
         "Black Box": 183222,
         "Materials": 32413,
-        "Financials": 166037,
+        "Financials": 145860,
         "Real Estate": 41708,
-        "Consumer Discretionary": 283066,
-        "Health Care": 600333,
-        "Industrials": 492918,
+        "Consumer Discretionary": 271930,
+        "Health Care": 617082,
+        "Industrials": 513095,
         "Communication Services": 254907,
-        "Consumer Staples": 90283,
+        "Consumer Staples": 101419,
         "Other": 22633,
         "Utilities": 12527
       },
@@ -450,8 +451,8 @@
       "sectors": {
         "Consumer Discretionary": 646380,
         "Energy": 148105,
-        "Financials": 2311114,
-        "Industrials": 864968,
+        "Financials": 2283354,
+        "Industrials": 892728,
         "Health Care": 1051651,
         "Information Technology": 237079,
         "Consumer Staples": 208551,
@@ -474,11 +475,11 @@
       "sectors": {
         "Industrials": 116690,
         "Consumer Discretionary": 58544,
-        "Financials": 155425,
+        "Financials": 154852,
         "Materials": 14744,
         "Information Technology": 148556,
         "Health Care": 23966,
-        "Communication Services": 15556,
+        "Communication Services": 16129,
         "Energy": 2827,
         "Real Estate": 7126,
         "Utilities": 97
@@ -523,56 +524,56 @@
   },
   "aggregate_sectors": {
     "Industrials": {
-      "fv_k": 49410251,
-      "positions": 2102
+      "fv_k": 50148084,
+      "positions": 2132
     },
     "Information Technology": {
-      "fv_k": 47378059,
-      "positions": 1828
+      "fv_k": 46836054,
+      "positions": 1809
     },
     "Health Care": {
-      "fv_k": 33049544,
-      "positions": 1449
+      "fv_k": 32838850,
+      "positions": 1440
     },
     "Financials": {
-      "fv_k": 27964780,
-      "positions": 955
+      "fv_k": 28882481,
+      "positions": 972
     },
     "Consumer Discretionary": {
-      "fv_k": 15839711,
-      "positions": 1080
+      "fv_k": 14428845,
+      "positions": 1033
     },
     "Black Box": {
-      "fv_k": 6543778,
-      "positions": 170
+      "fv_k": 6668612,
+      "positions": 172
     },
     "Communication Services": {
-      "fv_k": 5945715,
-      "positions": 254
+      "fv_k": 5935688,
+      "positions": 256
     },
     "Materials": {
-      "fv_k": 3619377,
-      "positions": 208
+      "fv_k": 3705040,
+      "positions": 206
     },
     "Consumer Staples": {
-      "fv_k": 3265172,
-      "positions": 270
+      "fv_k": 3245508,
+      "positions": 271
     },
     "Real Estate": {
-      "fv_k": 2347016,
-      "positions": 73
+      "fv_k": 2369260,
+      "positions": 74
     },
     "Other": {
-      "fv_k": 2074825,
-      "positions": 154
+      "fv_k": 2108833,
+      "positions": 150
     },
     "Energy": {
-      "fv_k": 1266157,
-      "positions": 72
+      "fv_k": 1281881,
+      "positions": 75
     },
     "Utilities": {
-      "fv_k": 1090978,
-      "positions": 57
+      "fv_k": 1173578,
+      "positions": 55
     },
     "Cash & Equivalents": {
       "fv_k": 501387,
@@ -581,92 +582,92 @@
   },
   "aggregate_industry_groups": {
     "Software & Services": {
-      "fv_k": 46001356,
-      "positions": 1746
+      "fv_k": 45447551,
+      "positions": 1728
     },
     "Commercial & Professional Services": {
-      "fv_k": 28819699,
-      "positions": 1187
+      "fv_k": 28728974,
+      "positions": 1171
     },
     "Health Care Equipment & Services": {
-      "fv_k": 27062947,
-      "positions": 1033
+      "fv_k": 27100764,
+      "positions": 1028
     },
     "Diversified Financials": {
-      "fv_k": 15361720,
-      "positions": 503
+      "fv_k": 15556685,
+      "positions": 500
     },
     "Capital Goods": {
-      "fv_k": 13800777,
-      "positions": 701
+      "fv_k": 14613035,
+      "positions": 744
     },
     "Insurance": {
-      "fv_k": 12594137,
-      "positions": 450
+      "fv_k": 13316873,
+      "positions": 470
     },
     "Consumer Services": {
-      "fv_k": 8257909,
-      "positions": 570
+      "fv_k": 8220355,
+      "positions": 576
     },
     "Transportation": {
-      "fv_k": 6549750,
-      "positions": 198
+      "fv_k": 6566050,
+      "positions": 201
     },
     "JV / Fund of Funds": {
-      "fv_k": 6097769,
-      "positions": 44
+      "fv_k": 6222603,
+      "positions": 46
     },
     "Pharmaceuticals, Biotechnology & Life Sciences": {
-      "fv_k": 5986597,
-      "positions": 416
+      "fv_k": 5738086,
+      "positions": 412
     },
     "Media & Entertainment": {
-      "fv_k": 5098729,
-      "positions": 192
-    },
-    "Retailing": {
-      "fv_k": 4020968,
-      "positions": 210
+      "fv_k": 5088702,
+      "positions": 194
     },
     "Materials": {
-      "fv_k": 3619377,
-      "positions": 208
+      "fv_k": 3705040,
+      "positions": 206
+    },
+    "Retailing": {
+      "fv_k": 2712920,
+      "positions": 166
     },
     "Real Estate": {
-      "fv_k": 2347016,
-      "positions": 73
+      "fv_k": 2369260,
+      "positions": 74
     },
     "Other": {
-      "fv_k": 2074825,
-      "positions": 154
-    },
-    "Consumer Durables & Apparel": {
-      "fv_k": 2021876,
-      "positions": 152
+      "fv_k": 2108833,
+      "positions": 150
     },
     "Food, Beverage & Tobacco": {
-      "fv_k": 1966509,
+      "fv_k": 1986245,
       "positions": 178
     },
+    "Consumer Durables & Apparel": {
+      "fv_k": 1958905,
+      "positions": 143
+    },
     "Automobiles & Components": {
-      "fv_k": 1538958,
+      "fv_k": 1536665,
       "positions": 148
     },
     "Technology Hardware & Equipment": {
-      "fv_k": 1376544,
-      "positions": 80
+      "fv_k": 1388344,
+      "positions": 79
     },
     "Energy": {
-      "fv_k": 1266157,
-      "positions": 72
+      "fv_k": 1281881,
+      "positions": 75
     },
     "Utilities": {
-      "fv_k": 1090978,
-      "positions": 57
+      "fv_k": 1173578,
+      "positions": 55
     },
     "Household & Personal Products": {
-      "fv_k": 952098,
-      "positions": 71
+      "fv_k": 912698,
+      "positions": 72
     },
     "Telecommunication Services": {
       "fv_k": 846986,
@@ -703,36 +704,36 @@
   },
   "aggregate_types": {
     "First Lien": {
-      "fv_k": 159340515,
-      "positions": 6323
+      "fv_k": 158825611,
+      "positions": 6297
     },
     "Common Equity": {
-      "fv_k": 17891801,
-      "positions": 1155
+      "fv_k": 18319993,
+      "positions": 1156
     },
     "Subordinated": {
-      "fv_k": 7309857,
-      "positions": 190
-    },
-    "Second Lien": {
-      "fv_k": 6255007,
-      "positions": 175
+      "fv_k": 7431950,
+      "positions": 185
     },
     "Preferred Equity": {
-      "fv_k": 6218663,
-      "positions": 453
+      "fv_k": 6321881,
+      "positions": 457
+    },
+    "Second Lien": {
+      "fv_k": 6150420,
+      "positions": 172
     },
     "Other": {
-      "fv_k": 2353690,
-      "positions": 153
+      "fv_k": 2143429,
+      "positions": 154
     },
     "Unsecured": {
       "fv_k": 670801,
       "positions": 62
     },
     "Warrant": {
-      "fv_k": 142448,
-      "positions": 176
+      "fv_k": 146048,
+      "positions": 177
     },
     "Mezzanine": {
       "fv_k": 69000,
