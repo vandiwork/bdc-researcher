@@ -1,11 +1,77 @@
 {
-  "fetched_utc": "2026-12-24T03:36:12.809402+00:00",
+  "fetched_utc": "2026-12-25T03:18:47.011888+00:00",
   "sources": [
     "Bloomberg",
     "Financial Times",
     "WSJ"
   ],
   "items": [
+    {
+      "title": "Main Street Capital Corp. (MAIN) Financials - The Wall Street Journal",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9DeG5ZRFZLOWVFYmJzV0xyTG5jUWtSejJna1BfMU5vNHlMVUZtb3gzbWNBTTBjNEsyZHMzSlh5LTdsanZkT2tXa1hwOUZFOWFIVElRcmNxWXNYbzdqdjBwM0N2MlUwbnZJUDNmUDMxSEdyOF9EbUY0?oc=5",
+      "source": "WSJ",
+      "published": "Thu, 24 Dec 2026 09:37:00 GMT",
+      "published_iso": "2026-12-24T09:37:00+00:00",
+      "tickers": [
+        "MAIN"
+      ],
+      "category": "company"
+    },
+    {
+      "title": "Blue Owl Capital Corp. (OBDC) Financials - The Wall Street Journal",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcGNvc1FHUkVwaXdYd1p2ejk1cG9OVXh6a2lPVG14YjhmN3d3OERaaGRoVkJpaUhOQ0RuY3BEMnlyLWUyeEw1ZU5jS3JrYzRWSWZZNGhNZ0lWS0ZvY3ljUEF3dmEyb0laRVNkdEtMTFhCeXZPbGFmaTE1S3lwUVFjMUQzZw?oc=5",
+      "source": "WSJ",
+      "published": "Thu, 24 Dec 2026 00:36:00 GMT",
+      "published_iso": "2026-12-24T00:36:00+00:00",
+      "tickers": [
+        "OBDC"
+      ],
+      "category": "company"
+    },
+    {
+      "title": "Goldman Sachs BDC Inc. (GSBD) Financials - The Wall Street Journal",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPU0xnbXktckgyV1BIMmZ2OUIxZE5JbVcxYVk0TzU0bkhudGJOcUJ2V1NJenlUaDl5T2dKMndrd2Noek1QWlA5RTBocmpoZFo2OUlaTlhMRFd1OE14dExlamlXYm0xS1FfWkFCWmhBX1lNMEpKb2pQYUxEbnV4dWZoTUl3bzdudzA?oc=5",
+      "source": "WSJ",
+      "published": "Thu, 24 Dec 2026 00:30:00 GMT",
+      "published_iso": "2026-12-24T00:30:00+00:00",
+      "tickers": [
+        "GSBD"
+      ],
+      "category": "company"
+    },
+    {
+      "title": "Barings BDC Inc. (BBDC) Financials - The Wall Street Journal",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE16RndrRTcxSjlYbjNKYTk3VkNQbXl1dWY1TFNnU3FDLTdDTHEtcUVORTNub19FNHhKZ3VwMTBoSWxDOU9kdFpIVkFQQ0JUWksteUs1TFlQZV9pZVhWZ1o0UUNNT2k1dkVoR2R2NDRwU0JKUWp0U2NR?oc=5",
+      "source": "WSJ",
+      "published": "Thu, 24 Dec 2026 00:30:00 GMT",
+      "published_iso": "2026-12-24T00:30:00+00:00",
+      "tickers": [
+        "BBDC"
+      ],
+      "category": "company"
+    },
+    {
+      "title": "Bain Capital Specialty Finance Inc. (BCSF) Financials - The Wall Street Journal",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZmtFRTJXX2s2Q3dzYzZlemVEZWo3RFNZX01iTUZKYldKY1VkODFmd1pjeERkUnE1SDVpOWRjQTlhYnJWa0t3ME1HTW90TjFqQ0Zfb0ZPTWZ5ZUJyMHl6OXlUaElSaUhjT05JcnpDdS1KV0ZwY2lzT2NVSlR1S29TRFU3WQ?oc=5",
+      "source": "WSJ",
+      "published": "Wed, 23 Dec 2026 21:37:00 GMT",
+      "published_iso": "2026-12-23T21:37:00+00:00",
+      "tickers": [
+        "BCSF"
+      ],
+      "category": "company"
+    },
+    {
+      "title": "Ares Capital Corp. (ARCC) Financials - The Wall Street Journal",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxObkk4OEpST3huRVNsVjlaamdubDNvazRaWVZ1QU1YZ0Jmd1hFYnFwNFVmNEs2UUZKVEd5VTUzWERBaGR5TzlKcE1Rbm9XWU55X0ZacEVQaV81RHllREFSQkVCUFpvVW1TV2ZZM2g2ejc3RHFDQnhvby1wNEJMYmhwaFE0WQ?oc=5",
+      "source": "WSJ",
+      "published": "Wed, 23 Dec 2026 21:00:00 GMT",
+      "published_iso": "2026-12-23T21:00:00+00:00",
+      "tickers": [
+        "ARCC"
+      ],
+      "category": "company"
+    },
     {
       "title": "Golub Capital BDC Inc. (GBDC) Financials - The Wall Street Journal",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9GMlZiSEVldXVHX1ZUZ2VqRjNObDVnRHJfbkhBdWk0eV9rZzdYUXlVaW5kNWZ1QXc4eFRlRHd1Y2U3WGVnNUprZzZrcUNFMG54Zkl3SklscV8wdEYxOVQ0SHZCNGd5aHczUElhOUwzSXV1Q1hDT19SYU5QODMwc1E?oc=5",
@@ -87,8 +153,8 @@
       "title": "Blackstone Secured Lending Fund (BXSL) Financials - The Wall Street Journal",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5HRzk5aVZocmdhZm9SS19lc1ZHRjhyQ1hmOFh5VDVzVDJ2SmpxUWV5dmluOVZqWG42UGtxZUVUX1dJSHAxbjI4OUJaR1Y4NTRTTXZfaDhMeXZiODBRTGhrRjBmakstSFM5c0J0d2V5UVh3NlNidEo0?oc=5",
       "source": "WSJ",
-      "published": "Tue, 22 Dec 2026 17:38:00 GMT",
-      "published_iso": "2026-12-22T17:38:00+00:00",
+      "published": "Tue, 22 Dec 2026 17:36:00 GMT",
+      "published_iso": "2026-12-22T17:36:00+00:00",
       "tickers": [
         "BXSL"
       ],
@@ -106,28 +172,6 @@
       "category": "company"
     },
     {
-      "title": "Main Street Capital Corp. (MAIN) Financials - The Wall Street Journal",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPOVBFRTlrWE1MRklSOFhMbmFqejZSTXh6SUZoeUpnck1aQ2d3aXVzN0tZaUZxNzAtUHdNXzI2LV9DV0JYeWJnWHlkMU45eXFDUzBkRjd6aUhvbmhrR181aEFJNk5Ka2g1dW10bEIyTUs1dUN0eFJxTHBpeXBfV3hvWkVsdw?oc=5",
-      "source": "WSJ",
-      "published": "Tue, 22 Dec 2026 00:56:00 GMT",
-      "published_iso": "2026-12-22T00:56:00+00:00",
-      "tickers": [
-        "MAIN"
-      ],
-      "category": "company"
-    },
-    {
-      "title": "Blue Owl Capital Corp. (OBDC) Financials - The Wall Street Journal",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcGNvc1FHUkVwaXdYd1p2ejk1cG9OVXh6a2lPVG14YjhmN3d3OERaaGRoVkJpaUhOQ0RuY3BEMnlyLWUyeEw1ZU5jS3JrYzRWSWZZNGhNZ0lWS0ZvY3ljUEF3dmEyb0laRVNkdEtMTFhCeXZPbGFmaTE1S3lwUVFjMUQzZw?oc=5",
-      "source": "WSJ",
-      "published": "Mon, 21 Dec 2026 22:03:00 GMT",
-      "published_iso": "2026-12-21T22:03:00+00:00",
-      "tickers": [
-        "OBDC"
-      ],
-      "category": "company"
-    },
-    {
       "title": "New Mountain Finance Corp. 8.25% Notes due 2028 (NMFCZ) Financials - The Wall Street Journal",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQUzBnUmhlaFpzeG50ajN4Vjg4VEhTblhSQkZQVG03Uk1YU2p2bjc1TnRFYzRMNG1ZQ3FDQXV0WHR5aHFRTUJtTVcwSTVBdTlzVzRoU1RBMF9Gb0hEaFhKMHFZOHIwcmJmRVlpd1VXaTg4YVJuNVR0NThqNnk0LXpvVQ?oc=5",
       "source": "WSJ",
@@ -135,17 +179,6 @@
       "published_iso": "2026-12-21T21:10:00+00:00",
       "tickers": [
         "NMFC"
-      ],
-      "category": "company"
-    },
-    {
-      "title": "Ares Capital Corp. (ARCC) Financials - The Wall Street Journal",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxObkk4OEpST3huRVNsVjlaamdubDNvazRaWVZ1QU1YZ0Jmd1hFYnFwNFVmNEs2UUZKVEd5VTUzWERBaGR5TzlKcE1Rbm9XWU55X0ZacEVQaV81RHllREFSQkVCUFpvVW1TV2ZZM2g2ejc3RHFDQnhvby1wNEJMYmhwaFE0WQ?oc=5",
-      "source": "WSJ",
-      "published": "Mon, 21 Dec 2026 15:52:00 GMT",
-      "published_iso": "2026-12-21T15:52:00+00:00",
-      "tickers": [
-        "ARCC"
       ],
       "category": "company"
     },
@@ -166,17 +199,6 @@
       "published_iso": "2026-12-21T07:34:00+00:00",
       "tickers": [
         "OBDC"
-      ],
-      "category": "company"
-    },
-    {
-      "title": "Goldman Sachs BDC Inc. (GSBD) Financials - The Wall Street Journal",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPU0xnbXktckgyV1BIMmZ2OUIxZE5JbVcxYVk0TzU0bkhudGJOcUJ2V1NJenlUaDl5T2dKMndrd2Noek1QWlA5RTBocmpoZFo2OUlaTlhMRFd1OE14dExlamlXYm0xS1FfWkFCWmhBX1lNMEpKb2pQYUxEbnV4dWZoTUl3bzdudzA?oc=5",
-      "source": "WSJ",
-      "published": "Mon, 21 Dec 2026 03:18:00 GMT",
-      "published_iso": "2026-12-21T03:18:00+00:00",
-      "tickers": [
-        "GSBD"
       ],
       "category": "company"
     },
@@ -221,17 +243,6 @@
       "published_iso": "2026-12-19T00:30:00+00:00",
       "tickers": [
         "TSLX"
-      ],
-      "category": "company"
-    },
-    {
-      "title": "Bain Capital Specialty Finance Inc. (BCSF) Financials - The Wall Street Journal",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZmtFRTJXX2s2Q3dzYzZlemVEZWo3RFNZX01iTUZKYldKY1VkODFmd1pjeERkUnE1SDVpOWRjQTlhYnJWa0t3ME1HTW90TjFqQ0Zfb0ZPTWZ5ZUJyMHl6OXlUaElSaUhjT05JcnpDdS1KV0ZwY2lzT2NVSlR1S29TRFU3WQ?oc=5",
-      "source": "WSJ",
-      "published": "Sat, 19 Dec 2026 00:30:00 GMT",
-      "published_iso": "2026-12-19T00:30:00+00:00",
-      "tickers": [
-        "BCSF"
       ],
       "category": "company"
     },
@@ -294,8 +305,8 @@
       "title": "MidCap Financial Investment Corp. 8% Notes due 2028 (MFICL) Historical Prices - The Wall Street Journal",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4wSTNxVVJPNUVzYmxCLTlVSktYSUFzXzdneGtUN1VYMHNZZ2Y2c2VWWXBMQXhDRllBVEFaeTBkaXZRUmZOTWkxQWc3V3JUR2swTnc2eTVMbWZ0NTlfemtKUXJwQnoyZk15SVFWZldR?oc=5",
       "source": "WSJ",
-      "published": "Thu, 17 Dec 2026 20:48:46 GMT",
-      "published_iso": "2026-12-17T20:48:46+00:00",
+      "published": "Thu, 17 Dec 2026 19:49:00 GMT",
+      "published_iso": "2026-12-17T19:49:00+00:00",
       "tickers": [
         "MFIC"
       ],
@@ -413,8 +424,8 @@
       "title": "Private credit’s ‘alpha’ problem",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9vQzI0NVF4cm9YUHlER2JwUFcydHE0eHN1TnFQaGV5RXdaNkZ3V0lwYmdhZ3RVZ1A0Y3Y5WS1fQlNDRmV5SkVwdlhBY3ZEM2k1MlNWeFlRbmhwZjNELU1jQTdLRTBob0YyVGNXdFI0Nmc?oc=5",
       "source": "Financial Times",
-      "published": "Thu, 26 Nov 2026 08:00:00 GMT",
-      "published_iso": "2026-11-26T08:00:00+00:00",
+      "published": "Fri, 27 Nov 2026 08:00:00 GMT",
+      "published_iso": "2026-11-27T08:00:00+00:00",
       "tickers": [],
       "category": "general"
     },
@@ -424,28 +435,6 @@
       "source": "Bloomberg",
       "published": "Wed, 25 Nov 2026 08:00:00 GMT",
       "published_iso": "2026-11-25T08:00:00+00:00",
-      "tickers": [
-        "OBDC"
-      ],
-      "category": "company"
-    },
-    {
-      "title": "Blue Owl, Blackstone Fund Stakes Bundled by Pension in Rare Deal",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWWxPS2x1OTVsekJkcU9WVG9GQk9aZXFRQnBSa3RxZm1pQ0tJeHZDanZ2eG9RdTctMlNTY250U0ZYTktBMVFxc0lBZk4wdUNtT3MyTjBqN3A3ZVFSU2J6TjR2XzhHem1nRVl4Mlg4cTZTdjlMbmNueVBsY0hBTG9LRVhDVXh2eHk0WjN1Nk84a1dURWlnM081N3ExYUZTNUZqbklUYm82TF9QeU1NUHF6VTRkMXY?oc=5",
-      "source": "Bloomberg",
-      "published": "Tue, 24 Nov 2026 08:00:00 GMT",
-      "published_iso": "2026-11-24T08:00:00+00:00",
-      "tickers": [
-        "OBDC"
-      ],
-      "category": "company"
-    },
-    {
-      "title": "Blue Owl to Present at Goldman Sachs 2026 Financial Services Conference – Company Announcement",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONDhrQmRmdWIxYnpmTU10WkNueFA2bl9IaVZlR0RDYnJaMWhoaVRWT0xkLWI2bE5raVczWWJsUjBFVFhzT3A4cGZSTXJOa0JPLTBILWlhNVBkSTJ6X0c3eGhGdDByeXlaYmJRMVFQNEFjUjFHbG1RR3k4NXNZdFZ0NUdocVEzR0NiVlZ0XzVXLTFqclBuNlZtQw?oc=5",
-      "source": "Financial Times",
-      "published": "Tue, 24 Nov 2026 08:00:00 GMT",
-      "published_iso": "2026-11-24T08:00:00+00:00",
       "tickers": [
         "OBDC"
       ],
@@ -500,6 +489,17 @@
       "tickers": [
         "ARCC",
         "MFIC"
+      ],
+      "category": "company"
+    },
+    {
+      "title": "Ares Capital Corp",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1EclRVR2t5djU4bnRxOUpqMkExSVZ5aFJQTXBMcUdFdjNQTnhacHVQdUhteDRFcTJxelJNRW1JOE1FeHFpT0RTSjN3OGI3NndN?oc=5",
+      "source": "Bloomberg",
+      "published": "Tue, 27 Oct 2026 07:00:00 GMT",
+      "published_iso": "2026-10-27T07:00:00+00:00",
+      "tickers": [
+        "ARCC"
       ],
       "category": "company"
     },
@@ -576,6 +576,17 @@
       "category": "general"
     },
     {
+      "title": "Blue Owl to launch ‘big push’ into insurance",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPdDZ1ZXVMVGYzQ2xKTlYwOEJHRzRUUDlpWURmU2tubVgzcHVzNTU1YVplVXZHUHZqLWxrWGZCQTdZcFl2SFpFdncxbU4yNHZ1WDJUZmRDallYN3ZwS1lqcGJmcGIyRnE0a0kzY1NqMVBGMTNvbldpY3pheU9zUU1Wa2poNUU?oc=5",
+      "source": "Financial Times",
+      "published": "Tue, 06 Oct 2026 07:00:00 GMT",
+      "published_iso": "2026-10-06T07:00:00+00:00",
+      "tickers": [
+        "OBDC"
+      ],
+      "category": "company"
+    },
+    {
       "title": "KKR Private Credit Fund Creeps Beyond 5% Cap to Meet Redemptions",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYzk4QkxhMTFSWEV5aHlZT2pSTVVtWEVlQTFqcHFla0RSRjQyVHRjTFRWN1puRUhZcF90VnFIbTBtRHBtV0JDSkJTRGw3ZmUyZHh2RHRhYnk5UnpobXRQdDlYSmlmLXB1d1ZqaHdHLS0yWGF1Rnd6X3N2QlI3N0VNWjdjRGd2OFFOMlpmNlBoaUFPa3drZVBBNHRhVlY1T3N6QXJ3MW8zVGdid00telRrQmxuemRlb0pyRUNMM3BNSQ?oc=5",
       "source": "Bloomberg",
@@ -645,6 +656,17 @@
       "category": "company"
     },
     {
+      "title": "Company Spotlight – Bain Capital Specialty Finance: BI Replay",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOSndrMVE4TE5XS0JBUEE4UGstdEtCNDlTbF9mMVNuV056TksteFgyQUVxQmpRQ3ZKQjJEYXJFVFFPZDVwYThuNnAwTkRJdjJjMWFXWExsRnVDUUFsR0pLaUpZTFUybm01bGtZcTZqQUFoVXlWcVdqdC13al9HZGJ4emZzS3NyekRDOERrNDYxVnNOb1NFYkRxRS1mdW5vODZmRExUVVBqRTNTWlpiYkRZZG0ta2VOckVCQkhBaGpjUnBORy1EQ2FrbUdJRC04TmlnejZHSXU3a1VZeDQ?oc=5",
+      "source": "Bloomberg",
+      "published": "Tue, 22 Sep 2026 07:00:00 GMT",
+      "published_iso": "2026-09-22T07:00:00+00:00",
+      "tickers": [
+        "BCSF"
+      ],
+      "category": "company"
+    },
+    {
       "title": "Private Credit Jenga Tower Teeters as Treasuries Climb",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPakFSd25xdXhveEZyakpBdEJmbHBQdWpBX1I2RkRid3RjRGdvcl9rN2pHTk9Hbmt3TGtOZW1LU3dvQk1OY3FveXRSQ2ZqdnJIVE1RTVc3ejBTYms2bFh1T2ZzVXNMbzkwQ3hWdzcxSHozSDBHQlFoN19ySldlRjQwUDY2RXgyT2R3MUxXaHdfSm1KTnFOaVFaY0FtdzQ0dzY0X0FqbmJkeG13bVpI?oc=5",
       "source": "Bloomberg",
@@ -659,17 +681,6 @@
       "source": "Bloomberg",
       "published": "Sat, 05 Sep 2026 07:00:00 GMT",
       "published_iso": "2026-09-05T07:00:00+00:00",
-      "tickers": [
-        "OBDC"
-      ],
-      "category": "company"
-    },
-    {
-      "title": "Blue Owl Is Said to Plan Public Company for Data Center Roll-Up",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOS08wbWliZlVwTlhKdmEycW5wNkwzMEd2di04OVlMWUxFTnc5UFNsVzBvbGRjTXVrQzdadS1OdkEtdTZRY0JYWUtJQUcyZjlDb2xiMFZ6VGg4SVkwSWJVU0l2dnB3cVl3NjRIM1g5eGVQbm16RXF2STY4UmxVQmhDN2tlNWNEY18wNHBaV0V1QzVKQ29OLWZrb21XRU5rRy0tYjZocWNtUzJia0R4eWdiTk82Mlo?oc=5",
-      "source": "Bloomberg",
-      "published": "Fri, 04 Sep 2026 07:00:00 GMT",
-      "published_iso": "2026-09-04T07:00:00+00:00",
       "tickers": [
         "OBDC"
       ],
@@ -845,6 +856,15 @@
       "category": "company"
     },
     {
+      "title": "Private Credit Keeps $14 Billion Trapped in Bid to Outlast Storm",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOR2RDQ254cWo0ai1zZ1NrcjRKc2dOUEJKMENOLUFmako0end0UXR6dk1kTEN1WlZFS2NXSDhmbHI1SGRDTEVuTVNhWjVYNkdQQS1RclBsWHhSM0czT1Jxa3ozOHZmZEl2VGlZemFrSmtMNHFLaGE0WlNCVmZtdGdydHdZQ3JMZUl2Sm51cVVsNURzTGh4OFlUWTdJX0tvaUwyaVBQSmdab0lKRVY3a2UxTlRpNFM?oc=5",
+      "source": "Bloomberg",
+      "published": "Thu, 02 Jul 2026 07:00:00 GMT",
+      "published_iso": "2026-07-02T07:00:00+00:00",
+      "tickers": [],
+      "category": "general"
+    },
+    {
       "title": "Two Blue Owl Private Credit Funds Impose Caps After Redemption Requests",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNE45a2R4MHNUOFFrNkFDMHlPYm1tTkNGekRnSGotVDRnRUt0TXBLa3hqdnFGSURxRHBEUXZ3aVRCczI5WUNqR1hTSXBZRklicnV3Qndtajd5Nmh3VXphNWpRWHJDdlB2ZmVXS1VDUS14ZEM1VHRFTFJibkRXUmlZaGRpZ0pweWZhSzV5MkViaHBpUmEwZFJ2NGhGLUlSMFp6VmR2R2JqMkdna1JpRjBRX2V3?oc=5",
       "source": "Bloomberg",
@@ -950,6 +970,17 @@
       "category": "general"
     },
     {
+      "title": "Blackstone BCRED Joins Private Credit Funds Limiting Redemptions",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVzI1MVJPTGpYYjMtYXhWc2FaTHphU0ltZnpYb0FfQWZYTWhhcTNqMWtJS1JyYVV5ZXR0OHBkMU9oRTN1QkZIeGpFMnl5LVE3Zk5wakpYZk53b0tGNWFVT0xaUlVXcmN2ZFltSzBWdHkya1ZHcEtEbGx1T3ZVQ01rUk9lVnpTS3pNRDNWaUtZSW1YSERESmxDOGVJbjUtcmRobnhMYTJpTkp5SVBwUXowNXNMeDhJUQ?oc=5",
+      "source": "Bloomberg",
+      "published": "Thu, 04 Jun 2026 07:00:00 GMT",
+      "published_iso": "2026-06-04T07:00:00+00:00",
+      "tickers": [
+        "BCRED"
+      ],
+      "category": "company"
+    },
+    {
       "title": "Watch Blackstone Private Credit Fund Caps Redemptions",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNaDItT0c3Z0hrWlZEcmpLc3dLXzFON2FaOTlqZmxoN1lNSm05cGNUck12VFlWS0tieUt4ZUtSanMxSG9BOVpBRVV5dHlCV0RkSWFKaHVCMllaTXJXTHdzdlYwZmh2cjNpU29YS0tRTE5XVVB5RDhSMTBLLW5oc1lIQi1LSy1kV00tZmFuUmhrR3htSE9TZHBvYUIwc0VZQlN4OHhDSg?oc=5",
       "source": "Bloomberg",
@@ -1002,6 +1033,15 @@
       "source": "Bloomberg",
       "published": "Thu, 21 May 2026 07:00:00 GMT",
       "published_iso": "2026-05-21T07:00:00+00:00",
+      "tickers": [],
+      "category": "general"
+    },
+    {
+      "title": "Exclusive | Barings Amasses $19 Billion for Direct Lending to Businesses",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWHpMTVdHSktqS2w2Y1BERThUdUF2WmpJMnNVdmlHMjVZdFpsWG1CLVQ3UkhxMzNyNlJ5Zkg5WlQ5Smp4NkRQeEgzYmtoTk9qZFYtYTVSNjBDNm5Hci1yNXlneVFvV01QNGp3T0hHTHZMaXpkN1hXYm9YY0ZHTEdfdHozTW9wN2JBSFdVUW1vMExoMmRqcUJaXzNIeU8xRktBQzhOclh1WmdEb0U?oc=5",
+      "source": "WSJ",
+      "published": "Tue, 19 May 2026 11:05:16 GMT",
+      "published_iso": "2026-05-19T11:05:16+00:00",
       "tickers": [],
       "category": "general"
     },
@@ -1120,15 +1160,6 @@
       "category": "general"
     },
     {
-      "title": "Goldman Sachs Private Credit Fund’s Share of Bad Loans Rises",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRlg3U2gyLWxLVkhxUlJqcHk1X0N5eGh2S1pmTzVXWjVWRHo0LVhqZURmUERkdXRuZjdwOGNhMlZZdGpNS3FPQUk3c29IWWpGaGoySVkwZXhJRE40VFZkX0FLbGRzVy13dEN2WEl0VFUtNFpoSmlhOVhVNE9YX1NBaHQydHdoS0ZPYWVHWXZ0c1NJbDVPVXZpeUE0aUJDc21kdTJqNXQzeHJUQ0tieHk1VWpvYnVGZw?oc=5",
-      "source": "Bloomberg",
-      "published": "Fri, 08 May 2026 07:00:00 GMT",
-      "published_iso": "2026-05-08T07:00:00+00:00",
-      "tickers": [],
-      "category": "general"
-    },
-    {
       "title": "Apollo Steps Up Private Credit Reform Push",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPeUN1OEh5Q0VSU3I0QkRXcmpqVEhLVl80UjE1S0Jkei1CUDVNcEh4UzNram54Ym45cWQ2aDFYbm9IZXpOSlU4STVST1JWdkJiV1J2Z3E3d21YUDhUTy16SHBWQ3pBUVpEc2t2MzFkV2xnajVQQVIzZ0pJektwbWNPTk0zOGdnakFNTHA1Z1c1V1VhZXN4aUpJUWFrbXA?oc=5",
       "source": "Bloomberg",
@@ -1178,17 +1209,6 @@
       "category": "general"
     },
     {
-      "title": "Blue Owl Data Center Operator Stack Is Said to Consider $30 Billion Sale of Asia Operations",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQOXlydzk5TmlESUpZd01CVHB1NVUzQUlKQTJkQUFsYXF4TWhhNC1ocVZ4UjhCb3lFTFRzWVJJY2NvRmZ3X3ZlVkhDRU9rU1Foa1ktMEl2LWlBdXYzc3Yzams1akZ5OVh6Z1dQNFB1d0xnVkZULUF6TmpNdVpoSGJYTnVYbE1qU1J6bUxVZFJmaVdhcnFLdXNBYzBoMXhLTFhQeUVjWEJiZFVYOWs4QXZHb2xiRkkxWnl5N1ZCakVfUzdkeUxv?oc=5",
-      "source": "Bloomberg",
-      "published": "Wed, 06 May 2026 07:00:00 GMT",
-      "published_iso": "2026-05-06T07:00:00+00:00",
-      "tickers": [
-        "OBDC"
-      ],
-      "category": "company"
-    },
-    {
       "title": "Private Credit Fund Touts Quick Profit Buying Debt at 65 Cents",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRlZzdjEydkZWRmZ6NzY4dV9xREU5bFRlYlpvZDF3LXBpTEpha0VvdVZzd1laVjZBcTdORS15UVZiM0hUOGhzYktsR3lCa1ZOOVFwSGpqaFdxa1J5YVVSenpMUGZUc0ZnNWMwNEFOTGFkWmlkQkg5RjJ2Q0Z0amVjc0V4MXJDU3F3MHY0RGpSRVZRc3VWRloyVGoxTjVJRENSOWp5UEswTDc5Q1FYVlphUE5Sdw?oc=5",
       "source": "Bloomberg",
@@ -1221,6 +1241,17 @@
       "source": "Bloomberg",
       "published": "Fri, 01 May 2026 07:00:00 GMT",
       "published_iso": "2026-05-01T07:00:00+00:00",
+      "tickers": [
+        "OBDC"
+      ],
+      "category": "company"
+    },
+    {
+      "title": "Blue Owl draws in $9bn as private credit market cools",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPRjBjQkVlRUJfbm9Tc1J1emdUV3B3OW4xc3VwUERNZlFsSGR0aW9QR0lKU2NlbUYtTUJoYlBvSWx0cTQ2VklncTRiUGgyeWhaRzFwaXp1OEZ4V19mZGJuX1RKQXhTdXdPQV90UGdKenZqX3c1ZDExTWtSYjlueWlvREsxdzY?oc=5",
+      "source": "Financial Times",
+      "published": "Thu, 30 Apr 2026 07:00:00 GMT",
+      "published_iso": "2026-04-30T07:00:00+00:00",
       "tickers": [
         "OBDC"
       ],
@@ -1531,15 +1562,6 @@
       "category": "company"
     },
     {
-      "title": "Private Credit Is Not on Sale",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeU9rcVRhcGY0U294Wl9scWo0a1hKdDJkNzZ6V2FBTU5UUWZTQUhDSlRxUTMtUE9ydWxYT190dHB2UXI5VU1GbURSZkxSSGpTR2NNczZaSURXN0lLUE1VN191elo2RGF1VDlVUzlURUF0OHQzVHhDb0hFR1dBLW1sR3VHaDFhVWliODhNWk5zYw?oc=5",
-      "source": "Bloomberg",
-      "published": "Tue, 24 Mar 2026 07:00:00 GMT",
-      "published_iso": "2026-03-24T07:00:00+00:00",
-      "tickers": [],
-      "category": "general"
-    },
-    {
       "title": "Ares Limits Private Credit Fund Withdrawals as Redemptions Surge",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQkxGMUFaaXJwWFU5Rk1Va0tmbnhTMVB2LXdlcy15bDVwbmU2ZE9uRndNWjhOaVh5VHZYYXRpRTZkczVPQlJLTzBhcURrUkw1ODVma3FDRUJTVm9UOEk2c3YtamhYVDBJbF9UYXQyelJfenRiMlpFbHE1QVdzRU80TjB0dWY1NEFVOTJZcTVUOU9IY0F5Y19SZlBTZUVzNUpkRTZFRmI4N1V2QXFuWlpmeTdyRUl5Zw?oc=5",
       "source": "Bloomberg",
@@ -1652,17 +1674,6 @@
       "category": "general"
     },
     {
-      "title": "Stock Movers: Blue Owl Capital, Bumble, Dollar General",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcmVjel91Uk84dGJzVWVFeG9IQ2ZVU1duNkVZY3l4dW9FRkUyR0RvT0ZGa0Z2SVZsVnRhdTVtaG1DLVlPbld5N2ZpMmRLaG5DWW9vajUtZ0NHOG5jV2NWVnZYMzVjNENLNFVpZWJZNnRMaG1sTkhzdWlnRmVOOEpMRzVsYnhZZjdGWlpfNmdEaGJGU2dpY0dMRUhIN1VJUzF3a05HQmE1ckkzNWM?oc=5",
-      "source": "Bloomberg",
-      "published": "Thu, 12 Mar 2026 07:00:00 GMT",
-      "published_iso": "2026-03-12T07:00:00+00:00",
-      "tickers": [
-        "OBDC"
-      ],
-      "category": "company"
-    },
-    {
       "title": "Private Credit Gets Marked Down",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQR2RPMTdlamN5OHN6WmFTY19uelRrWDRXb2xPbW1VSzN6QUhxYWJZazV0bkFSV1RoWlU0SjYwQ0N2SjFMMXBtbzl2LTZBVF9mTUkycDRnbFBzU1hMRTM5RTBXNzdBLTByODd1QVUtRG5Wb2NNRG1jd1dOX2dubjloTUVabVc0N09fR3FrSmNaXzlGdw?oc=5",
       "source": "Bloomberg",
@@ -1752,9 +1763,9 @@
       "category": "company"
     },
     {
-      "title": "People Are Worried About BCRED Liquidity",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQ2sza2xaQXhaSldJSDg5TFVkZUdTeFVSSDU1WG42ZWROMHNvWjlhbndEdlFVUjVmUXFIalctdXNxdHBDR0tWMW9LcXB6YmVtM2VjbzRBSjNxdGNlV1FGcGhKdTBrS1ZDcUF3OEJVcmp3c3RFdUxldE1pNnVUREV1ZmVMdzhnRFc2U1VSUlBIU2M5U2FZczVaSXc2b2swQQ?oc=5",
-      "source": "Bloomberg",
+      "title": "Blackstone employees commit $150m amid record BCRED redemptions",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVkN3TWhYaFV5cXRpRTlUWDlOSi1zcFVFLUVoZDBkam1xNzFYUGp1MWVScVdLcXVDNzlqdDNJT2hiV0dtRzdmejJ6Yl9Lb1E0YWttbnhhUmVnckkweUZaZ1FpN1Q4eW1iMjVOZ2E2ZUpRX1B2cHg3dm1qbTRPUUM1Tm0wUnhPd3dtUERYTEY2QVFucEM1eW1jZjNFQWxGVWpka2fSAasBQVVfeXFMTzdfaXNZNHQ4STJzRDBNZllWUXowT3N0emF0eGxzUkhGMHVzNmJ0NGotWEJwQTFEZ0dnVUd4emNXNUQ5V3N6WU9VMGlRNmx5NTVtbDRWOEZnbUx3bUkyeGxaVlBMMHpqX1lhOHVMemxlWGFqSkZuNUx4ZzRwYVkyS19vRmVsNnlqY25zWlFEM252dEJ4VGlST1VhRkJZcWxWVlVSLXJkVTN6bHpr?oc=5",
+      "source": "WSJ",
       "published": "Wed, 04 Mar 2026 08:00:00 GMT",
       "published_iso": "2026-03-04T08:00:00+00:00",
       "tickers": [
@@ -1763,9 +1774,9 @@
       "category": "company"
     },
     {
-      "title": "Blackstone employees commit $150m amid record BCRED redemptions",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVkN3TWhYaFV5cXRpRTlUWDlOSi1zcFVFLUVoZDBkam1xNzFYUGp1MWVScVdLcXVDNzlqdDNJT2hiV0dtRzdmejJ6Yl9Lb1E0YWttbnhhUmVnckkweUZaZ1FpN1Q4eW1iMjVOZ2E2ZUpRX1B2cHg3dm1qbTRPUUM1Tm0wUnhPd3dtUERYTEY2QVFucEM1eW1jZjNFQWxGVWpka2fSAasBQVVfeXFMTzdfaXNZNHQ4STJzRDBNZllWUXowT3N0emF0eGxzUkhGMHVzNmJ0NGotWEJwQTFEZ0dnVUd4emNXNUQ5V3N6WU9VMGlRNmx5NTVtbDRWOEZnbUx3bUkyeGxaVlBMMHpqX1lhOHVMemxlWGFqSkZuNUx4ZzRwYVkyS19vRmVsNnlqY25zWlFEM252dEJ4VGlST1VhRkJZcWxWVlVSLXJkVTN6bHpr?oc=5",
-      "source": "WSJ",
+      "title": "People Are Worried About BCRED Liquidity",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQ2sza2xaQXhaSldJSDg5TFVkZUdTeFVSSDU1WG42ZWROMHNvWjlhbndEdlFVUjVmUXFIalctdXNxdHBDR0tWMW9LcXB6YmVtM2VjbzRBSjNxdGNlV1FGcGhKdTBrS1ZDcUF3OEJVcmp3c3RFdUxldE1pNnVUREV1ZmVMdzhnRFc2U1VSUlBIU2M5U2FZczVaSXc2b2swQQ?oc=5",
+      "source": "Bloomberg",
       "published": "Wed, 04 Mar 2026 08:00:00 GMT",
       "published_iso": "2026-03-04T08:00:00+00:00",
       "tickers": [
@@ -1828,6 +1839,17 @@
       "published_iso": "2026-02-27T08:00:00+00:00",
       "tickers": [],
       "category": "general"
+    },
+    {
+      "title": "Credit Fears Put Blue Owl on Track For Worst Month Since 2022",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNzFxN0pMUWdaUkNDWVVrNWlYYWljbm42TmN1YlJTNFlyYnhINGVPTWFEaHFlVlM1OWMzeFlBVkFGcVJtbXptV2VNN3pPOGdsUWVrU19FODdWUFBJYXVDTUlWdHVudE5sVUpsdkxHNUk5WGppbEg4VU1jUXA5NFNvbUhTaVhTTm9YOG9ZcjhYTFJhUUVzRF8xdHREY2QzQnllQWxGRG1zT2o3RVpLN2loN2pB?oc=5",
+      "source": "Bloomberg",
+      "published": "Fri, 27 Feb 2026 08:00:00 GMT",
+      "published_iso": "2026-02-27T08:00:00+00:00",
+      "tickers": [
+        "OBDC"
+      ],
+      "category": "company"
     },
     {
       "title": "Apollo Private Credit Fund Marks Down Portfolio on Soured Loans",
@@ -1895,6 +1917,17 @@
       "published_iso": "2026-02-25T08:00:00+00:00",
       "tickers": [],
       "category": "general"
+    },
+    {
+      "title": "How Blue Owl’s battles sparked a chill for private credit",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUXhlNHNPMTRjdUlsTE1EMTF2QVBhRzhhUW5SLTRFaUFZMjdlNS1XQXk1T1NNb2J2c2dBOWFJVHNMdjllOHdzbHdYYzF2MkhhRVFJbXV1aWVmS1RSTUZBcTFfcTlLdFFJRlZSZmhVOEh5S0xmS05RX3BNcTY3cHhnbDhjV00?oc=5",
+      "source": "Financial Times",
+      "published": "Wed, 25 Feb 2026 08:00:00 GMT",
+      "published_iso": "2026-02-25T08:00:00+00:00",
+      "tickers": [
+        "OBDC"
+      ],
+      "category": "company"
     },
     {
       "title": "Blue Owl Fallout Sets Off Retail-Investor Panic. Their Advisers Are Urging Calm.",
@@ -2050,6 +2083,17 @@
       "source": "Bloomberg",
       "published": "Thu, 19 Feb 2026 08:00:00 GMT",
       "published_iso": "2026-02-19T08:00:00+00:00",
+      "tickers": [
+        "OBDC"
+      ],
+      "category": "company"
+    },
+    {
+      "title": "Blue Owl permanently halts redemptions at private credit fund aimed at retail investors",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMi1ZZm5KaHhTNTk0NDBOQ0JHLXVDemFsYmZDbmNyV1ZSWEdEeVBGdGhzcU1XUjVPajN3d0tHSFNFZ00zSHZmU3FTQUp2Mnp6RGM3WXJ4NVlFQlBuZklWRS0tSGoyUlduZlJvTmY2bzdheXhmcEUwMUI0NHNwYVA1dWxqTjE?oc=5",
+      "source": "Financial Times",
+      "published": "Wed, 18 Feb 2026 08:00:00 GMT",
+      "published_iso": "2026-02-18T08:00:00+00:00",
       "tickers": [
         "OBDC"
       ],
@@ -2626,6 +2670,15 @@
       "category": "general"
     },
     {
+      "title": "Private Credit’s Cracks Widened Before Turmoil: Credit Weekly",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZFpRbU1vaWlRdklHeXdwdWU2SEpqdGFERnc2Z0tOa0dWY2I4YTlrS1pRVklYNjFsZ19oaVpBZ08zZHBzaF80MjhsNWpxYlE0UUJLWUVYX2pqX2h1cnIwd2VlQkRRNnhJWVJQRFlwaGdtajNWMWlxQWZDcGpaYWoyOXZHamRUcUVjdFFNUTVVZnVDQUNaSXMxaUxUUGpTM21DRE96OV94MkY4T0xpOWotRw?oc=5",
+      "source": "Bloomberg",
+      "published": "Sat, 26 Apr 2025 07:00:00 GMT",
+      "published_iso": "2025-04-26T07:00:00+00:00",
+      "tickers": [],
+      "category": "general"
+    },
+    {
       "title": "T Rowe Price Oha Select Private Credit Fund",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE11NUV5SGt5Z0VYRWlSSmc2LWN3OU5RaGo3dDNqbHhIZWk3TGpzeDRGbFlQeXVkMXMzclpqZmpMR2lvck81aDM1RDdFcXd1eS1DTmNRWkJNbUhRc1BLTWg2UzRnSQ?oc=5",
       "source": "Bloomberg",
@@ -2741,17 +2794,6 @@
       "category": "company"
     },
     {
-      "title": "ARES CAPITAL CORPORATION - LEI: WEQ82666OJYSI5GUAB47",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9mMEtuS055cXZIbzhaNzFremJ6QTR4bzJEZnpHQi1GbDZ5NURWOEtwN2dzVXBBaXRSOWpXTjNWZmswSllpUjZhcWdwb1lvR2YtdWdNcGQwX2x6aUlHZjE4Mi1wWFRvc3c?oc=5",
-      "source": "Bloomberg",
-      "published": "Sun, 23 Feb 2025 19:52:55 GMT",
-      "published_iso": "2025-02-23T19:52:55+00:00",
-      "tickers": [
-        "ARCC"
-      ],
-      "category": "company"
-    },
-    {
       "title": "ARES CAPITAL EUROPE VI (E) II LEVERED, L.P.",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE02aFgzRnl1SnlRcDMyTERRNWt5MnBKcDd0LU93VkRkcXZaai02N0ZQNGVJY3BlMHFCb3JTOS1JUFhBTVpkMDVyeEFIdXB4ZkM1d2h0VlEtOUJTMU84M0dJbWlOcDZoenc?oc=5",
       "source": "Bloomberg",
@@ -2770,6 +2812,17 @@
       "published_iso": "2025-02-11T16:07:04+00:00",
       "tickers": [
         "BCRED"
+      ],
+      "category": "company"
+    },
+    {
+      "title": "Ares Capital Europe IV (D) Levered Feeder",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1scmNoakZidnlLOWhDNDZlUk9VelA1aW9MUHZWczY4QjJBbThkc3Z2ZlBaSm9MWGNoS3ItRnBOU3BQb2JHZUlpeDNvSW1PZWhLX2l6MmkxVUZfSlozNTFIcXM5ejVqcjQ?oc=5",
+      "source": "Bloomberg",
+      "published": "Fri, 07 Feb 2025 11:11:56 GMT",
+      "published_iso": "2025-02-07T11:11:56+00:00",
+      "tickers": [
+        "ARCC"
       ],
       "category": "company"
     },
@@ -2807,15 +2860,6 @@
       "category": "company"
     },
     {
-      "title": "Apollo Debt Solutions BDC/BDC",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBJWllxV1hvZXZJUGlwdHR4NXJpTllRNTl5d0laR2ptSTBoaTlfdi1mN0IyYUVyRGtieDNvWlJ4cjFBWXFwQUc2VVFfN3R6dVBkd1VSZQ?oc=5",
-      "source": "Bloomberg",
-      "published": "Wed, 05 Feb 2025 02:13:49 GMT",
-      "published_iso": "2025-02-05T02:13:49+00:00",
-      "tickers": [],
-      "category": "general"
-    },
-    {
       "title": "Blackstone Private Credit Fund Starts to Win Over Europe’s Rich",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQ2x1UFRCbGtKV1ZnT2hTcHp3X3ZqTi1ja2hXTlgzM2xldjhTdUFXSWFSV3EwTURuejZRU1JIdjlUSDFHc2NMOTAwd2ZVVG5nQllJcXhYeXhielh0S1VWVVZZblotV2tTNHBiMGtXUkhwc3NYbWd5YXlGamRoWmJrUF8tTEpqNlFBS0NBemxNSVF1UHIyUnpaMFN0TDRCSFBPXy1zWEdTUFZBZnNIWV9NenhxRE4?oc=5",
       "source": "Bloomberg",
@@ -2847,15 +2891,6 @@
         "PSEC"
       ],
       "category": "company"
-    },
-    {
-      "title": "Backdoor Private Credit Funds Lure Insurance Industry Billions",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPS0hEa0E3bkZMNzRkei1rNm0yR3NNeVVkREcyX2hkM1cwOFdtUnhKbW80djNyRmxXNnJQbVNKWFc0ekdVRXFhNEtjNlIwblNGd3FQZGJYQ3VxYWllbEJWNE5zZXQ5S09NT0VaSFVDUHJ6aHozMUlfVkl5ZUwxTTVCektWYWpNNldHaml1SUxjSDQzb0tMWEFkTXBpYWNaT2U1ZzBNYkdvTlJmcUpsaVpHaHNuMA?oc=5",
-      "source": "Bloomberg",
-      "published": "Thu, 21 Nov 2024 08:00:00 GMT",
-      "published_iso": "2024-11-21T08:00:00+00:00",
-      "tickers": [],
-      "category": "general"
     },
     {
       "title": "Ares Capital Europe VI (E) II Holdings S.à r.l.",
@@ -3020,6 +3055,17 @@
       "category": "general"
     },
     {
+      "title": "Blue Owl Lures Abu Dhabi’s Lunate for Wagers on Mid-Size Asset Managers",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaXFDQXZuS2FzWnRiRzJXbmV4aTl4ZVpGVUotRzhaNUNvUEk5OUM5bTJUOHh3U0JMd0kwbTJZRjZ6WW5nd1lqaGZ3Q2lDRjRPSWhEcHNzT1g1WUZjaHdVT0pfa0Z2NGc2OXUtRXFrVS1lZjU4N1ZGQ1hWcHN4WVlhMl9MMUR5OEpRWXJKb1JiYVQ1dkpOOWszRjFzNVZMQXljRmJDeFlqZzM3VVpPQnc?oc=5",
+      "source": "Bloomberg",
+      "published": "Wed, 07 Feb 2024 08:00:00 GMT",
+      "published_iso": "2024-02-07T08:00:00+00:00",
+      "tickers": [
+        "OBDC"
+      ],
+      "category": "company"
+    },
+    {
       "title": "MidCap Financial Investment Corp, MFIC:NSQ summary",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBsckNBS0ZsenpJMkY2NUctNjROTm9HNG45R0gyaXMtODh4YzVUdTRIcWdwaDF6Skl6dU1jelowSjBZejBKaTZnRGtjc290Q1lpZ19Bb2pueFdFR0lGaEJacWNpTFZXdDZ6OWx2NlR3?oc=5",
       "source": "Financial Times",
@@ -3067,17 +3113,6 @@
       "published_iso": "2023-12-04T08:00:00+00:00",
       "tickers": [],
       "category": "general"
-    },
-    {
-      "title": "Exclusive | Blue Owl to Expand Life-Sciences Business with Cowen Investments Acquisition",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQ05qRnA4Nlg4OGlOY1ZzdmhEV2F6dElWNk1VVGQ3eE5SX3owSFlqeDZmek5odUMzeTRnU055VWhqT2lKa0ZVR2NyT1FnMUV4RzRkSERhQlpjUGhURGlpZ2RjWWJuZElpNXRTU1dYMmg0WWVoRnNLcERUMGhYcHNqOGpzMUdkZ3liYlBjbk1Qb0IyUXA3ZzlJZ05tY1BMcnB4RWFpUUN3UXFTYWxqTDZpd3lUQ08?oc=5",
-      "source": "WSJ",
-      "published": "Sat, 28 Oct 2023 07:00:00 GMT",
-      "published_iso": "2023-10-28T07:00:00+00:00",
-      "tickers": [
-        "OBDC"
-      ],
-      "category": "company"
     },
     {
       "title": "Private Credit Lenders Giving Up Protections to Win Bigger Deals",
@@ -3143,15 +3178,6 @@
       "source": "Bloomberg",
       "published": "Fri, 17 Mar 2023 23:58:51 GMT",
       "published_iso": "2023-03-17T23:58:51+00:00",
-      "tickers": [],
-      "category": "general"
-    },
-    {
-      "title": "Blackstone’s $50 Billion Private Credit Fund Faces Its First Big Test",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTHNpRnlRQWM1UFFFYU44R3JrcEpZU2hndUNjbWJxN0VIWWJVMkN1Z2h2dGZPMFlBTThDN1o1QXhIaHZuTDcxM1dWMWZYN0czbG1NdHQ5NGNwbFp0M2xiWlZvTkRicDJ2dC1Ub3RBa1V6QjZyOExNTXlaWThDYnplcC1MTkdmOXBqLU5WM1dETk1Uc0dJbEZTZXBLMmtPU3ZoVWFPOVJkNEhja3FiVWotdFFKT1dxZ0VaWXg4clRGdDZkNWFL?oc=5",
-      "source": "Bloomberg",
-      "published": "Thu, 08 Dec 2022 08:00:00 GMT",
-      "published_iso": "2022-12-08T08:00:00+00:00",
       "tickers": [],
       "category": "general"
     },
@@ -3278,6 +3304,17 @@
       "published_iso": "2019-12-22T10:25:12+00:00",
       "tickers": [
         "MAIN"
+      ],
+      "category": "company"
+    },
+    {
+      "title": "BBDC | Barings BDC Inc. Analyst Estimates & Ratings",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5nWUZYbkg3eHp4ejBfWGpOZUpuSHhJQXFlenprWS1ZUi1ZSlJFWkM3T0xoSE5sdGZmejlUNFdsUlp6RnVZcXpOVS1UNXVVcW9RTUtxWFNBYlpFd05GVW9DOGpqTnRMUF9QMldPNQ?oc=5",
+      "source": "WSJ",
+      "published": "Sun, 22 Dec 2019 10:04:01 GMT",
+      "published_iso": "2019-12-22T10:04:01+00:00",
+      "tickers": [
+        "BBDC"
       ],
       "category": "company"
     },
@@ -3469,6 +3506,17 @@
       "category": "company"
     },
     {
+      "title": "Goldman Sachs BDC Inc",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5TeVJvdm5BeTJPZEFyU1JHVHkzMUhRa2FGekg3aUF0T3RiWGRfQk9LaDVCUGRRY0ZndmZBRHk4dkduV2Q3NnY3a2UtdDQxcXhtcnJ5d1g0N1psOUpjN2c?oc=5",
+      "source": "Bloomberg",
+      "published": "Thu, 28 Feb 2019 06:45:26 GMT",
+      "published_iso": "2019-02-28T06:45:26+00:00",
+      "tickers": [
+        "GSBD"
+      ],
+      "category": "company"
+    },
+    {
       "title": "Prospect Capital Corp",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBCQ1djUDlVMHBZVmN5NlBxSGhwX1FWUHVvMmp1Q25yUUxfZURQOTh1VnFXd3liWUhsZHNRTTFjeG1wV2JyMTRmYzRGOGpYSndrcTI1d0UzMU5DTVo3b3c?oc=5",
       "source": "Bloomberg",
@@ -3509,17 +3557,6 @@
       "published_iso": "2018-11-18T22:05:32+00:00",
       "tickers": [
         "BCSF"
-      ],
-      "category": "company"
-    },
-    {
-      "title": "Ares Capital Corp",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1EclRVR2t5djU4bnRxOUpqMkExSVZ5aFJQTXBMcUdFdjNQTnhacHVQdUhteDRFcTJxelJNRW1JOE1FeHFpT0RTSjN3OGI3NndN?oc=5",
-      "source": "Bloomberg",
-      "published": "Thu, 25 Jan 2018 04:49:33 GMT",
-      "published_iso": "2018-01-25T04:49:33+00:00",
-      "tickers": [
-        "ARCC"
       ],
       "category": "company"
     },
@@ -3674,17 +3711,6 @@
         "NMFC"
       ],
       "category": "company"
-    },
-    {
-      "title": "Goldman Sachs BDC Inc",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9ZcHRSRk1hbWNOb1BaR3EwdHh4WENLdV9oLXR3YWc2V1dJeWd0WmVnbjFUWGtSTVkxRzRxQldnNjNRR2dIcXF1WkpEakdmYUhF?oc=5",
-      "source": "Bloomberg",
-      "published": "Sat, 21 Mar 2015 00:12:30 GMT",
-      "published_iso": "2015-03-21T00:12:30+00:00",
-      "tickers": [
-        "GSBD"
-      ],
-      "category": "general"
     },
     {
       "title": "Golub Capital BDC Inc",
